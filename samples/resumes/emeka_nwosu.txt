@@ -1,0 +1,15 @@
+Emeka Nwosu
+emeka@example.com | 0706 555 0404
+
+OBJECTIVE
+Fresh graduate seeking an entry level data role.
+
+EXPERIENCE
+Data Intern, Port Harcourt Logistics (2025 - 2026)
+Cleaned delivery data in Excel and created charts. Assisted with SQL reports.
+
+EDUCATION
+HND Computer Science, Ogbonnaya Onu Polytechnic
+
+SKILLS
+Excel, SQL, Python basics, problem solving

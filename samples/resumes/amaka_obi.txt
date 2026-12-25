@@ -1,0 +1,18 @@
+Amaka Obi
+amaka.obi@example.com | 0803 555 0101 | Lagos
+
+SUMMARY
+Data analyst with 5 years of experience in banking and payments. I turn messy transaction data into clear dashboards and recommendations.
+
+EXPERIENCE
+Senior Data Analyst, PayBridge (2023 - present)
+Built Power BI dashboards used by the executive team. Wrote SQL pipelines on BigQuery. Ran A/B testing for checkout flows and presented results to stakeholders.
+
+Data Analyst, Unity Microfinance (2020 - 2023)
+Data cleaning of loan records with Python and pandas. Hypothesis testing on repayment behaviour. Automated reports in Excel.
+
+EDUCATION
+BSc Statistics, University of Nigeria, Nsukka
+
+SKILLS
+SQL, Python, pandas, Power BI, Excel, statistics, data visualization, communication, Airflow basics

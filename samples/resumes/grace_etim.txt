@@ -1,0 +1,18 @@
+Grace Etim
+grace.etim@example.com | 0813 555 0505
+
+SUMMARY
+Frontend developer with 4 years of experience building React and Vue applications.
+
+EXPERIENCE
+Frontend Developer, ShopNaija (2022 - present)
+React, Next.js, TypeScript, Tailwind. Integrated REST APIs.
+
+Web Developer, Freelance (2021 - 2022)
+HTML, CSS, JavaScript, WordPress sites for small businesses.
+
+EDUCATION
+BSc Computer Science, University of Calabar
+
+SKILLS
+React, Vue, TypeScript, JavaScript, HTML, CSS, Git, communication

@@ -1,0 +1,18 @@
+Tunde Bakare
+tunde.b@example.com | +2348125550202
+
+PROFILE
+Machine learning engineer focused on deep learning and computer vision.
+
+EXPERIENCE
+ML Engineer, VisionTech (2022 - present)
+Trained PyTorch object detection models and deployed them with Docker on AWS.
+
+Junior Developer, CodeHub (2021 - 2022)
+Built REST APIs in FastAPI.
+
+EDUCATION
+MSc Computer Science, University of Lagos
+
+SKILLS
+Python, PyTorch, TensorFlow, computer vision, Docker, AWS, Git, machine learning

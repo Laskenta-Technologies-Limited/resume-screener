@@ -1,0 +1,18 @@
+Zainab Musa
+zainab.musa@example.com | 0905 555 0303 | Abuja
+
+ABOUT ME
+Business intelligence analyst who loves storytelling with data.
+
+WORK HISTORY
+BI Analyst, Northern Telecoms (2019 - 2022)
+Designed Tableau dashboards, wrote SQL queries against PostgreSQL, data wrangling with Python.
+
+Data Analyst, Kano Agro Exchange (2022 - present)
+Statistical analysis of commodity prices, regression analysis, built machine learning forecasts with scikit-learn, presentation skills for board meetings.
+
+EDUCATION
+BSc Economics, Ahmadu Bello University
+
+SKILLS
+SQL, Python, Tableau, statistics, scikit-learn, data cleaning, communication, Excel
